@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Cossette Titre", sans-serif;
+  background: #f4f4f1;
+  color: #1f1f1f;
+}
+
+.main-wrapper {
+  width: min(900px, 90%);
+  margin: 0 auto;
+  padding: 60px 0;
+}
+
+.main-title {
+  text-align: center;
+}
+
+.main-title h1 {
+  margin: 0;
+  font-size: 5rem;
+  letter-spacing: 0;
+  font-weight: 100;
+}
+
+.main-subtext {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.main-subtext p {
+  margin: 8px 0 0;
+  font-size: 18px;
+}
+
+.skills-grid {
+  text-align: center;
+}
+
+.skills-list h2 {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.skills-list h3 {
+  display: inline-block;
+  margin: 6px;
+  padding: 10px 16px;
+}
+
+.projects {
+  text-align: center;
+  font-size: 2rem;
+}
+
+.project-card-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.project-card {
+  border: 1px solid black;
+  padding: 20px;
+}
+
+.project-card img {
+  width: 100%;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.project-card p {
+  margin: 6px 0;
+}
+
+.footer-wrapper {
+  margin-top: 60px;
+  text-align: center;
+}
+
+#copy-email {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+#copy-email:hover {
+  color: blue;
+}
+
+@media (max-width: 700px) {
+  .main-title h1 {
+    font-size: 36px;
+  }
+
+  .project-card-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+.title-image-stack {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin: 30px auto 0;
+}
+
+.portrait-img {
+  width: 100%;
+  display: block;
+}
+
+.graffiti-text {
+  position: absolute;
+  width: 50%;
+  left: 20%;
+  top: 0;
+  transform: translate(-50%, -10%);
+  animation: stampIn 0.8s ease-out forwards;
+  opacity: 0;
+  z-index: 2;
+  filter: drop-shadow(3px 0 0 black) drop-shadow(-3px 0 0 black)
+    drop-shadow(0 3px 0 black) drop-shadow(0 -3px 0 black)
+    drop-shadow(2px 2px 0 black) drop-shadow(-2px 2px 0 black)
+    drop-shadow(2px -2px 0 black) drop-shadow(-2px -2px 0 black);
+}
+
+@keyframes stampIn {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -10%) scale(1.5) rotate(-8deg);
+  }
+
+  70% {
+    opacity: 1;
+    transform: translate(-50%, -10%) scale(0.95) rotate(2deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -10%) scale(1) rotate(0);
+  }
+}
